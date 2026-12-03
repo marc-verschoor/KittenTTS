@@ -1,0 +1,5 @@
+# Voice Asset Manager — on top of the kittenml install (see ../requirements.txt)
+fastapi
+uvicorn[standard]
+openpyxl
+python-multipart

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Asset Manager</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <h1>Voice Assets</h1>
+    <div id="system-list"></div>
+    <form id="add-system-form" class="add-form">
+      <input id="new-system-name" placeholder="System name" required>
+      <input id="new-system-short" placeholder="short_name" required
+             pattern="[a-z0-9]+([_-][a-z0-9]+)*" title="lowercase, digits, _ -">
+      <button type="submit">+ Add system</button>
+    </form>
+    <hr class="sidebar-sep">
+    <button id="custom-voices-nav" class="system-item">★ Custom voices</button>
+  </aside>
+
+  <main id="main">
+    <div id="empty-hint">Select or create a system on the left.</div>
+
+    <div id="voices-panel" hidden>
+      <header id="voices-header">
+        <h2>Custom voices</h2>
+      </header>
+      <p class="muted">A custom voice is cloned from a reference recording plus
+        its transcript. Supply <strong>WAV, MP3, FLAC or OGG</strong>,
+        <strong>5&ndash;30 seconds</strong> of a <strong>single speaker</strong>
+        with no background noise, max 10&nbsp;MB. The reference text must be
+        exactly what is said in the clip. Once added, the voice can be selected
+        as a system voice for its language.</p>
+      <div id="voice-list"></div>
+      <form id="add-voice-form" class="voice-form">
+        <h3>Add a custom voice</h3>
+        <label>Name
+          <input name="name" required placeholder="e.g. Marc"></label>
+        <label>Language
+          <select name="language" required></select></label>
+        <label>Reference audio (WAV / MP3 / FLAC / OGG, 5&ndash;30 s)
+          <input type="file" name="audio" required
+                 accept=".wav,.mp3,.flac,.ogg,audio/wav,audio/mpeg,audio/flac,audio/ogg"></label>
+        <label>Reference text — exactly what the clip says
+          <textarea name="reference_text" rows="2" required
+                    placeholder="The literal transcript of the recording…"></textarea></label>
+        <button type="submit" class="primary">Add voice</button>
+      </form>
+    </div>
+
+    <div id="system-panel" hidden>
+      <header id="system-header">
+        <div>
+          <h2 id="system-title"></h2>
+          <span class="muted" id="system-short"></span>
+        </div>
+        <div id="system-actions">
+          <label class="checkbox"><input type="checkbox" id="only-pending" checked>
+            only missing / outdated</label>
+          <button id="batch-btn" class="primary">Generate batch</button>
+          <button id="export-btn" title="Export this system as an Excel workbook">Export Excel</button>
+          <button id="zip-btn" title="Download all MP3s of this system as one zip">Download ZIP</button>
+          <button id="delete-system-btn" class="danger">Delete system</button>
+        </div>
+      </header>
+
+      <section id="voice-settings">
+        <h3>Voices <span class="muted">(one per language, used for every asset
+          of this system)</span></h3>
+        <div id="voice-selects"></div>
+      </section>
+
+      <div id="batch-progress" hidden>
+        <progress id="batch-bar" max="1" value="0"></progress>
+        <span id="batch-label"></span>
+        <button id="batch-cancel" class="danger small">Cancel</button>
+      </div>
+
+      <section id="categories"></section>
+
+      <form id="add-category-form" class="add-form row">
+        <input id="new-category-name" placeholder="New category name" required>
+        <button type="submit">+ Add category</button>
+      </form>
+    </div>
+  </main>
+</div>
+<div id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

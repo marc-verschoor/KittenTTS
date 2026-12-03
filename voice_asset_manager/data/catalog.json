@@ -1,0 +1,694 @@
+{
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "systems": [
+    {
+      "name": "Jamil Healthcare",
+      "short_name": "jamil",
+      "voices": {
+        "nl": "DutchGrandpaStory",
+        "en": "Bruno"
+      },
+      "categories": [
+        {
+          "name": "Welkom",
+          "assets": [
+            {
+              "name": "welcome",
+              "short_name": "welcome",
+              "texts": {
+                "nl": "Welkom bij /dʒeɪ/amiel Healthcare Center. ",
+                "en": "Welcome to Jamil Healthcare Center."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij /dʒeɪ/amiel Healthcare Center.",
+                  "at": 1796312671.151789,
+                  "voice": "DutchGrandpaStory"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Healthcare Center.",
+                  "at": 1796305029.817916,
+                  "voice": "Bruno"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Gesloten Meldingen",
+          "assets": [
+            {
+              "name": "Vakantie_27dec",
+              "short_name": "vak_27dec",
+              "texts": {
+                "nl": "Welkom bij Jamil Healthcare Center. \n\nFor English, please press nine. \n\nVoor spoed, toets een 1, u wordt doorverbonden met de dokterstelefoon. \n\nDe praktijk is gesloten tot en met zondag zevenentwintig december. Voor waarnemingen en spoedgevallen die niet kunnen wachten tot na de vakantie; belt u op werkdagen van 8 uur tot 5 uur de dokterstelefoon op nul tien, twee acht zes, vijf nul, vijf nul. ik herhaal: nul tien, twee acht zes, vijf nul, vijf nul.\n\nNa 5 uur , In de avond, nacht of weekend, belt u alléén bij spoedgevallen met de Huisartsenpost  op nul tien, twee negen nul negen, acht acht acht. Ik herhaal: nul tien, twee negen nul negen, acht acht acht.\n\nVoor medicijnen die u chronisch gebruikt kunt u naar uw eigen apotheek. De verbinding wordt nu verbroken.",
+                "en": "For emergencies please press one, you will be connected to the GP phone. \n\nOur practice is closed until December twenty-seven. For emergencies that cannot wait until our practice reopens, please call the GP phone at zero one zero, two eight six, five zero, five zero. I repeat: zero one zero, two eight six, five zero, five zero. \nAfter five o'clock, in the evening or during weekends, you can call the GP Post at zero one zero, two nine zero nine, eight eight eight. I repeat zero one zero, two nine zero nine, eight eight eight.\n\nMedication you use chronically can be obtained at your own pharmacy. The connection will now be terminated."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Healthcare Center. \n\nFor English, please press nine. \n\nVoor spoed, toets een 1, u wordt doorverbonden met de dokterstelefoon. \n\nDe praktijk is gesloten tot en met zondag zevenentwintig december. Voor waarnemingen en spoedgevallen die niet kunnen wachten tot na de vakantie; belt u op werkdagen van 8 uur tot 5 uur de dokterstelefoon op nul tien, twee acht zes, vijf nul, vijf nul. ik herhaal: nul tien, twee acht zes, vijf nul, vijf nul.\n\nNa 5 uur , In de avond, nacht of weekend, belt u alléén bij spoedgevallen met de Huisartsenpost  op nul tien, twee negen nul negen, acht acht acht. Ik herhaal: nul tien, twee negen nul negen, acht acht acht.\n\nVoor medicijnen die u chronisch gebruikt kunt u naar uw eigen apotheek. De verbinding wordt nu verbroken.",
+                  "at": 1796305055.6123788,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "For emergencies please press one, you will be connected to the GP phone. \n\nOur practice is closed until December twenty-seven. For emergencies that cannot wait until our practice reopens, please call the GP phone at zero one zero, two eight six, five zero, five zero. I repeat: zero one zero, two eight six, five zero, five zero. \nAfter five o'clock, in the evening or during weekends, you can call the GP Post at zero one zero, two nine zero nine, eight eight eight. I repeat zero one zero, two nine zero nine, eight eight eight.\n\nMedication you use chronically can be obtained at your own pharmacy. The connection will now be terminated.",
+                  "at": 1796305082.040877,
+                  "voice": "Bruno"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Keuzemenu",
+          "assets": [
+            {
+              "name": "A-0 Gesloten",
+              "short_name": "a0_gesloten",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Wij zijn momenteel gesloten. U kunt wel gebruik maken van ons keuzemenu. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Wij zijn momenteel gesloten. U kunt wel gebruik maken van ons keuzemenu. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee.",
+                  "at": 1796305090.4708219,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            },
+            {
+              "name": "A-1 Open",
+              "short_name": "a1_open",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. For English, press nine.  Om een herhaalrecept in te spreken, toets twee. Wilt u de assistente spreken, toets drie. Voor intercollegiaal overleg, toets vier. Als u geen keuze maakt, dan wordt u automatisch doorverbonden met de assistente.",
+                "en": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. To speak with an assistant, press three. For intercollegial consultation, press four. If you do not make a choice, you will be connected to the assistant automatically."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. For English, press nine.  Om een herhaalrecept in te spreken, toets twee. Wilt u de assistente spreken, toets drie. Voor intercollegiaal overleg, toets vier. Als u geen keuze maakt, dan wordt u automatisch doorverbonden met de assistente.",
+                  "at": 1796305102.912262,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. To speak with an assistant, press three. For intercollegial consultation, press four. If you do not make a choice, you will be connected to the assistant automatically.",
+                  "at": 1796305117.693581,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-2 Overleg",
+              "short_name": "a2_overleg",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. In verband met werkoverleg zijn wij momenteel beperkt bereikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. Due to a staff meeting, we are currently limited available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. In verband met werkoverleg zijn wij momenteel beperkt bereikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305128.080205,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. Due to a staff meeting, we are currently limited available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305139.2435641,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-3 Lunch",
+              "short_name": "a3_lunch",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. In verband met lunchpauze zijn wij beperkt bereikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één.  For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. We are currently on our lunch break. For urgent matters, please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. In verband met lunchpauze zijn wij beperkt bereikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één.  For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305148.7926311,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. We are currently on our lunch break. For urgent matters, please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305158.81852,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-4 Nawerktijd",
+              "short_name": "a4_nawerktijd",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. For emergencies, press one. Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305167.395222,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305175.55965,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-5 Vrijdagmiddag",
+              "short_name": "a5_vrijdagmiddag",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee.",
+                  "at": 1796305180.314711,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            },
+            {
+              "name": "A-6 Geen assistente",
+              "short_name": "a6_geen_assistente",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Er is momenteel geen assistente beschikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één.  For emergencies, press one.  Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. There is currently no assistant available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Er is momenteel geen assistente beschikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één.  For emergencies, press one.  Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305190.057955,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. There is currently no assistant available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305199.1626801,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-7 Geen assistente flex",
+              "short_name": "a7_geen_ass_flex",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Er is momenteel geen assistente beschikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. [[en]] For emergencies, press one. [[nl]] Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. There is currently no assistant available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Er is momenteel geen assistente beschikbaar. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. [[en]] For emergencies, press one. [[nl]] Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305210.258903,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. There is currently no assistant available. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305219.568059,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "A-8 Nascholing",
+              "short_name": "a8_nascholing",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Om een herhaalrecept in te spreken, toets twee.",
+                  "at": 1796305223.600522,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            },
+            {
+              "name": "A-9 Vrijdag dienst",
+              "short_name": "a9_vrijdag_dienst",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. [[en]] For emergencies, press one. [[nl]] Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                "en": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Maak een keuze uit de volgende opties: Voor spoedgevallen, toets één. [[en]] For emergencies, press one. [[nl]] Om een herhaalrecept in te spreken, toets twee. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796305231.644258,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "Welcome to Jamil Health Care Center. Please choose from the following options: [[nl]] Voor spoedgevallen, toets één. [[en]] For emergencies, press one. To request a prescription refill, press two. For intercollegial consultation, press four.",
+                  "at": 1796305240.4582558,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "Callback",
+              "short_name": "callback",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Wij werken met een terugbelsysteem. Voor afspraken of urgente vragen blijf aan de lijn. Belt u voor een uitslag, kies vijf, of bij overige niet urgente vragen een zes om teruggebeld te worden. Mocht u blijven wachten dan kan u nog steeds zes kiezen om teruggebeld te worden."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Wij werken met een terugbelsysteem. Voor afspraken of urgente vragen blijf aan de lijn. Belt u voor een uitslag, kies vijf, of bij overige niet urgente vragen een zes om teruggebeld te worden. Mocht u blijven wachten dan kan u nog steeds zes kiezen om teruggebeld te worden.",
+                  "at": 1796305253.282176,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Meldteksten",
+          "assets": [
+            {
+              "name": "Calamiteiten",
+              "short_name": "calamiteiten",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center. Wegens een storing of calamiteit zijn wij momenteel telefonisch niet bereikbaar. [[en]] We are currently unavailable due to an outage or calamity. "
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center. Wegens een storing of calamiteit zijn wij momenteel telefonisch niet bereikbaar. [[en]] We are currently unavailable due to an outage or calamity.",
+                  "at": 1796305259.289821,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            },
+            {
+              "name": "Vakantie",
+              "short_name": "vakantie",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center.",
+                  "at": 1796305261.2810938,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            },
+            {
+              "name": "Pharmarepeat",
+              "short_name": "pharmarepeat",
+              "texts": {
+                "nl": "Dit is de receptenlijn van Jamil Health Care Center. Spreek uw volledige naam, geboortedatum, het medicijn en de dosering in. Zodra u klaar bent met inspreken kunt u de verbinding verbreken.",
+                "en": "This is the repeat prescription service of Jamil Healthcare Center. Please provide your name, date of birth, the name and dose of the medication. Once you are done, you can hang up. "
+              },
+              "generated": {
+                "nl": {
+                  "text": "Dit is de receptenlijn van Jamil Health Care Center. Spreek uw volledige naam, geboortedatum, het medicijn en de dosering in. Zodra u klaar bent met inspreken kunt u de verbinding verbreken.",
+                  "at": 1796305269.74953,
+                  "voice": "custom:Roelof Hemmen"
+                },
+                "en": {
+                  "text": "This is the repeat prescription service of Jamil Healthcare Center. Please provide your name, date of birth, the name and dose of the medication. Once you are done, you can hang up.",
+                  "at": 1796305277.064539,
+                  "voice": "Bruno"
+                }
+              }
+            },
+            {
+              "name": "Wachtrij Aankondiging",
+              "short_name": "wachtrij",
+              "texts": {
+                "nl": "Welkom bij Jamil Health Care Center."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Jamil Health Care Center.",
+                  "at": 1796305278.725374,
+                  "voice": "custom:Roelof Hemmen"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Groene Hilledijk",
+      "short_name": "gcgh",
+      "voices": {
+        "nl": "DutchGrandpaStory",
+        "en": "Bruno"
+      },
+      "categories": [
+        {
+          "name": "Open Menu",
+          "assets": [
+            {
+              "name": "Welkomsbericht",
+              "short_name": "welkom",
+              "texts": {
+                "nl": "Welkom bij Gezondheidscentrum Groene Hilledijk.",
+                "en": "Welcome to General Practice Groene Hilledijk."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Welkom bij Gezondheidscentrum Groene Hilledijk.",
+                  "at": 1796302592.7678971,
+                  "voice": "DutchGrandpaStory"
+                },
+                "en": {
+                  "text": "Welcome to General Practice Groene Hilledijk.",
+                  "at": 1796298145.51547,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Antwoordmenu 1",
+              "short_name": "menu1",
+              "texts": {
+                "nl": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Voor het aanvragen van een herhaalrecept, toets twee. Voor contact met de assistente, toets drie of blijf aan de lijn. Voor intercollegiaal overleg, toets vier.",
+                "en": "For emergency, press one. To request a repeat prescription, press two. Do you have a question for the assistant or do you want to make an appointment, press three."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Voor het aanvragen van een herhaalrecept, toets twee. Voor contact met de assistente, toets drie of blijf aan de lijn. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796298156.4513762,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "For emergency, press one. To request a repeat prescription, press two. Do you have a question for the assistant or do you want to make an appointment, press three.",
+                  "at": 1796298162.873317,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Doorschakeling Spoed",
+              "short_name": "spoed",
+              "texts": {
+                "nl": "U wordt doorgeschakeld naar de spoedlijn.",
+                "en": "You will be forwarded to the emergency line."
+              },
+              "generated": {
+                "nl": {
+                  "text": "U wordt doorgeschakeld naar de spoedlijn.",
+                  "at": 1796298164.387993,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "You will be forwarded to the emergency line.",
+                  "at": 1796298166.179687,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Herhaalrecept",
+              "short_name": "herhaalrecept",
+              "texts": {
+                "nl": "Aanvragen voor herhaalrecepten die wij ontvangen liggen na twee werkdagen klaar voor u bij de apotheek. Spreek duidelijk uw naam, geboortedatum, de naam van de medicatie, de gebruikte dosis én uw apotheek in. Sluit af met een hekje.",
+                "en": "Applications received are ready for you at the pharmacy after two working days. Please clearly state your name, date of birth, the name of the medication, the dosage used and your pharmacy. When you have finished, press the hash key."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Aanvragen voor herhaalrecepten die wij ontvangen liggen na twee werkdagen klaar voor u bij de apotheek. Spreek duidelijk uw naam, geboortedatum, de naam van de medicatie, de gebruikte dosis én uw apotheek in. Sluit af met een hekje.",
+                  "at": 1796298175.2637591,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "Applications received are ready for you at the pharmacy after two working days. Please clearly state your name, date of birth, the name of the medication, the dosage used and your pharmacy. When you have finished, press the hash key.",
+                  "at": 1796298183.130404,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Antwoordmenu Assistente",
+              "short_name": "menu_assistente",
+              "texts": {
+                "nl": "U heeft voor de assistente gekozen. Toets één om een afspraak te annuleren. Toets twee voor het opvragen van een uitslag. Toets drie of blijf aan de lijn als u de assistente wilt spreken voor het maken van een afspraak of overige vragen.",
+                "en": "Press one to cancel your appointment. For the result of your examination, press two. To speak with the assistant or to make an appointment, press three."
+              },
+              "generated": {
+                "nl": {
+                  "text": "U heeft voor de assistente gekozen. Toets één om een afspraak te annuleren. Toets twee voor het opvragen van een uitslag. Toets drie of blijf aan de lijn als u de assistente wilt spreken voor het maken van een afspraak of overige vragen.",
+                  "at": 1796298191.118685,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "Press one to cancel your appointment. For the result of your examination, press two. To speak with the assistant or to make an appointment, press three.",
+                  "at": 1796298195.896109,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Annuleren afspraak",
+              "short_name": "annuleren",
+              "texts": {
+                "nl": "Om uw afspraak af te zeggen, spreekt u duidelijk uw naam, geboortedatum, datum van de afspraak en met wie u de afspraak heeft in. Sluit af met een hekje, u krijgt geen bevestiging.",
+                "en": "To cancel your appointment, please state your name, date of birth, date of the appointment and with whom you have the appointment. When you are finished, press the hash key. You will not receive any confirmation."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Om uw afspraak af te zeggen, spreekt u duidelijk uw naam, geboortedatum, datum van de afspraak en met wie u de afspraak heeft in. Sluit af met een hekje, u krijgt geen bevestiging.",
+                  "at": 1796298202.7972531,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "To cancel your appointment, please state your name, date of birth, date of the appointment and with whom you have the appointment. When you are finished, press the hash key. You will not receive any confirmation.",
+                  "at": 1796298209.737221,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Uitslag",
+              "short_name": "uitslag",
+              "texts": {
+                "nl": "Het doorgeven van uitslagen doen wij in de middag. Wij bellen u hiervoor terug. Spreekt u duidelijk uw naam en geboortedatum in zodat we ons kunnen voorbereiden. Sluit af met een hekje en u hoort direct hoe laat u wordt teruggebeld.",
+                "en": "You will receive a phone call with your results in the afternoon. Please state your name and date of birth, in order for us to find your test results. When you are finished, press the hash key and we will schedule the callback appointment."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Het doorgeven van uitslagen doen wij in de middag. Wij bellen u hiervoor terug. Spreekt u duidelijk uw naam en geboortedatum in zodat we ons kunnen voorbereiden. Sluit af met een hekje en u hoort direct hoe laat u wordt teruggebeld.",
+                  "at": 1796298217.499376,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "You will receive a phone call with your results in the afternoon. Please state your name and date of birth, in order for us to find your test results. When you are finished, press the hash key and we will schedule the callback appointment.",
+                  "at": 1796298225.737716,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Assistente wachtrij",
+              "short_name": "ass_wachtrij",
+              "texts": {
+                "nl": "Wij kunnen u terugbellen zodat u niet hoeft te wachten aan de telefoon. Toets hiervoor een één. Wanneer u geen keuze maakt, wordt u automatisch in de wachtrij geplaatst. Indien de wachtrij langer is dan normaal, ontvangt u alsnog automatisch een terugbelafspraak, zodat u niet onnodig lang in de wachtrij hoeft te blijven.",
+                "en": "You want to make an appointment or you have a question for the assistant. We can call you back so you don't have to wait on the phone. To do this, press one. Otherwise, please hold and you will automatically be placed in the queue. When the queue is too long, you will automatically be forwarded to make a callback appointment."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Wij kunnen u terugbellen zodat u niet hoeft te wachten aan de telefoon. Toets hiervoor een één. Wanneer u geen keuze maakt, wordt u automatisch in de wachtrij geplaatst. Indien de wachtrij langer is dan normaal, ontvangt u alsnog automatisch een terugbelafspraak, zodat u niet onnodig lang in de wachtrij hoeft te blijven.",
+                  "at": 1796298235.767309,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "You want to make an appointment or you have a question for the assistant. We can call you back so you don't have to wait on the phone. To do this, press one. Otherwise, please hold and you will automatically be placed in the queue. When the queue is too long, you will automatically be forwarded to make a callback appointment.",
+                  "at": 1796298246.376758,
+                  "voice": "Bella"
+                }
+              }
+            },
+            {
+              "name": "Intercollegiaal",
+              "short_name": "intercollegiaal",
+              "texts": {
+                "nl": "Let op, deze lijn is alleen voor collega zorgverleners. Bent u patiënt, bel dan opnieuw en kies voor optie drie."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Let op, deze lijn is alleen voor collega zorgverleners. Bent u patiënt, bel dan opnieuw en kies voor optie drie.",
+                  "at": 1796298251.138457,
+                  "voice": "DutchWeatherPresenter"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pauze Menu",
+          "assets": [
+            {
+              "name": "Pauze Assistente",
+              "short_name": "pauze_assistente",
+              "texts": {
+                "nl": "Op dit moment is de assistente niet bereikbaar in verband met andere werkzaamheden. U kunt op dit moment niet blijven wachten aan de telefoon. In plaats daarvan bellen we u terug. Blijft u aan de lijn om de terugbelafspraak in te plannen.",
+                "en": "The assistant is unavailable at this moment. Please hold the line to make a callback appointment."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Op dit moment is de assistente niet bereikbaar in verband met andere werkzaamheden. U kunt op dit moment niet blijven wachten aan de telefoon. In plaats daarvan bellen we u terug. Blijft u aan de lijn om de terugbelafspraak in te plannen.",
+                  "at": 1796298258.7359328,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "The assistant is unavailable at this moment. Please hold the line to make a callback appointment.",
+                  "at": 1796298262.3080242,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Middag Gesloten Menu",
+          "assets": [
+            {
+              "name": "Middag gesloten",
+              "short_name": "middag_gesloten",
+              "texts": {
+                "nl": "[[en]] For English, press nine. [[nl]] De praktijk is momenteel niet telefonisch bereikbaar. Voor medische spoedgevallen die niet kunnen wachten tot de eerstvolgende werkdag kunt u contact opnemen met De Dokterstelefoon, telefoonnummer: nul tien, twee acht zes, vijf nul, vijf nul. Ik herhaal: nul tien, twee acht zes, vijf nul, vijf nul. Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl.",
+                "en": "At the moment the lines are closed. In case of a life-threatening emergency, call one one two. For all other emergencies that cannot wait until the next working day, please contact De Dokterstelefoon on telephone number: zero one zero, two eight six, five zero, five zero. I repeat, telephone number: zero one zero, two eight six, five zero, five zero. To request a repeat prescription, press two. If you want to cancel your appointment, press three. For all other questions, we kindly ask you to call again the next working day. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl."
+              },
+              "generated": {
+                "nl": {
+                  "text": "[[en]] For English, press nine. [[nl]] De praktijk is momenteel niet telefonisch bereikbaar. Voor medische spoedgevallen die niet kunnen wachten tot de eerstvolgende werkdag kunt u contact opnemen met De Dokterstelefoon, telefoonnummer: nul tien, twee acht zes, vijf nul, vijf nul. Ik herhaal: nul tien, twee acht zes, vijf nul, vijf nul. Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl.",
+                  "at": 1796298288.353484,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "At the moment the lines are closed. In case of a life-threatening emergency, call one one two. For all other emergencies that cannot wait until the next working day, please contact De Dokterstelefoon on telephone number: zero one zero, two eight six, five zero, five zero. I repeat, telephone number: zero one zero, two eight six, five zero, five zero. To request a repeat prescription, press two. If you want to cancel your appointment, press three. For all other questions, we kindly ask you to call again the next working day. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl.",
+                  "at": 1796298314.480633,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Namiddag Menu",
+          "assets": [
+            {
+              "name": "Namiddag",
+              "short_name": "namiddag",
+              "texts": {
+                "nl": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. De assistente is momenteel niet meer bereikbaar. Voor zaken die echt niet kunnen wachten tot de eerstvolgende werkdag, toets één en u wordt doorverbonden met de spoedlijn. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl. Voor intercollegiaal overleg, toets vier.",
+                "en": "For emergency, press one. To request a repeat prescription, press two. If you want to cancel your appointment, press three. The assistant is no longer available today. In case you have an issue that cannot wait until the next working day, press one to get transferred to the emergency line. For all other questions, we kindly ask you to call again the next working day. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. De assistente is momenteel niet meer bereikbaar. Voor zaken die echt niet kunnen wachten tot de eerstvolgende werkdag, toets één en u wordt doorverbonden met de spoedlijn. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl. Voor intercollegiaal overleg, toets vier.",
+                  "at": 1796298339.643405,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "For emergency, press one. To request a repeat prescription, press two. If you want to cancel your appointment, press three. The assistant is no longer available today. In case you have an issue that cannot wait until the next working day, press one to get transferred to the emergency line. For all other questions, we kindly ask you to call again the next working day. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl.",
+                  "at": 1796298357.987044,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Gesloten Menu",
+          "assets": [
+            {
+              "name": "Gesloten",
+              "short_name": "gesloten",
+              "texts": {
+                "nl": "Op dit moment zijn wij gesloten. [[en]] For English, press nine. [[nl]] In het geval van levensbedreigende spoed belt u één één twee. Voor alle andere spoedgevallen die niet kunnen wachten tot de eerstvolgende werkdag, neemt u contact op met de Huisartsenpost, op telefoonnummer: nul tien, twee negen nul negen, acht acht acht. Ik herhaal, telefoonnummer: nul tien, twee negen nul negen, acht acht acht. Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl.",
+                "en": "At the moment we are closed. In case of a life-threatening emergency, call one one two. For all other emergencies that cannot wait until the next working day, please contact the Huisartsenpost on telephone number: zero one zero, two nine zero nine, eight eight eight. I repeat, telephone number: zero one zero, two nine zero nine, eight eight eight. To request a repeat prescription, press two. If you want to cancel your appointment, press three. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Op dit moment zijn wij gesloten. [[en]] For English, press nine. [[nl]] In het geval van levensbedreigende spoed belt u één één twee. Voor alle andere spoedgevallen die niet kunnen wachten tot de eerstvolgende werkdag, neemt u contact op met de Huisartsenpost, op telefoonnummer: nul tien, twee negen nul negen, acht acht acht. Ik herhaal, telefoonnummer: nul tien, twee negen nul negen, acht acht acht. Voor het aanvragen van een herhaalrecept, toets twee. Wilt u uw afspraak afzeggen, toets drie. Voor overige zaken vragen we u vriendelijk de eerstvolgende werkdag opnieuw contact op te nemen. Wist u dat u veel zaken ook online kunt regelen via ons patiëntenportaal, op onze website: gezondheidscentrum groene hilledijk punt nl.",
+                  "at": 1796298387.236654,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "At the moment we are closed. In case of a life-threatening emergency, call one one two. For all other emergencies that cannot wait until the next working day, please contact the Huisartsenpost on telephone number: zero one zero, two nine zero nine, eight eight eight. I repeat, telephone number: zero one zero, two nine zero nine, eight eight eight. To request a repeat prescription, press two. If you want to cancel your appointment, press three. You can also ask questions and arrange appointments in our patient portal on our website: gezondheidscentrum groene hilledijk dot nl.",
+                  "at": 1796298411.4208798,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Calamiteiten Menu",
+          "assets": [
+            {
+              "name": "Calamiteiten",
+              "short_name": "calamiteiten",
+              "texts": {
+                "nl": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Wegens onvoorziene omstandigheden op de praktijk kunnen we u op dit moment helaas niet te woord staan. Excuses voor het ongemak, we proberen dit zo snel mogelijk op te lossen. Heeft u een spoedvraag die niet kan wachten, toets dan nu een één, u komt dan binnen op de spoedlijn. Voor het aanvragen van een herhaalrecept, toets twee. Voor het annuleren van een afspraak, toets drie. Voor overige zaken vragen we u later opnieuw te bellen. Hartelijk dank voor uw begrip.",
+                "en": "Due to unforeseen circumstances at the practice, we are currently unable to take your call. We apologize for any inconvenience this may cause. If you are experiencing a life-threatening situation, please press one, and you will be transferred to the emergency line. To request a repeat prescription, press two. If you wish to cancel your appointment, press three. For all other inquiries, please attempt to contact us at a later time. We appreciate your understanding and patience."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Voor spoed, toets één. [[en]] In case of an emergency, press one. For English, press nine. [[nl]] Wegens onvoorziene omstandigheden op de praktijk kunnen we u op dit moment helaas niet te woord staan. Excuses voor het ongemak, we proberen dit zo snel mogelijk op te lossen. Heeft u een spoedvraag die niet kan wachten, toets dan nu een één, u komt dan binnen op de spoedlijn. Voor het aanvragen van een herhaalrecept, toets twee. Voor het annuleren van een afspraak, toets drie. Voor overige zaken vragen we u later opnieuw te bellen. Hartelijk dank voor uw begrip.",
+                  "at": 1796298432.3711958,
+                  "voice": "DutchWeatherPresenter"
+                },
+                "en": {
+                  "text": "Due to unforeseen circumstances at the practice, we are currently unable to take your call. We apologize for any inconvenience this may cause. If you are experiencing a life-threatening situation, please press one, and you will be transferred to the emergency line. To request a repeat prescription, press two. If you wish to cancel your appointment, press three. For all other inquiries, please attempt to contact us at a later time. We appreciate your understanding and patience.",
+                  "at": 1796298452.766505,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Volbericht",
+          "assets": [
+            {
+              "name": "Volbericht",
+              "short_name": "volbericht",
+              "texts": {
+                "nl": "Alle belmogelijkheden voor vandaag zijn bezet. Dit betekent dat wij u vandaag helaas niet meer te woord kunnen staan. Probeert u het de volgende werkdag nog eens. In het geval van levensbedreigende spoed vragen wij u opnieuw te bellen en optie één te kiezen.",
+                "en": "All callback options for today are taken. This means that unfortunately we can no longer speak to you today. Please try again the next working day. In case of an emergency, call again and press one."
+              },
+              "generated": {
+                "nl": {
+                  "text": "Alle belmogelijkheden voor vandaag zijn bezet. Dit betekent dat wij u vandaag helaas niet meer te woord kunnen staan. Probeert u het de volgende werkdag nog eens. In het geval van levensbedreigende spoed vragen wij u opnieuw te bellen en optie één te kiezen.",
+                  "at": 1796298713.177984,
+                  "voice": "DutchGrandpaStory"
+                },
+                "en": {
+                  "text": "All callback options for today are taken. This means that unfortunately we can no longer speak to you today. Please try again the next working day. In case of an emergency, call again and press one.",
+                  "at": 1796298472.829111,
+                  "voice": "Bella"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Vakantie",
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "custom_voices": [
+    {
+      "name": "Roelof Hemmen",
+      "language": "nl",
+      "reference_text": "Ik ben begonnen als redacteur, ik ben verslaggever geweest, parlementair verslaggever, en en de laatste vijftien jaar presentator van het half acht. Dus eh, ik vond het echt een eer. Dus waarom stop je er dan mee. Het is de mooiste baan ter wereld.",
+      "file": "voices/Roelof Hemmen/reference.wav",
+      "seconds": 12.5,
+      "created_at": 1796301328.188308,
+      "settings": {
+        "speed": 1.0,
+        "preset": "expressive",
+        "temperature": 0.45
+      }
+    }
+  ]
+}
