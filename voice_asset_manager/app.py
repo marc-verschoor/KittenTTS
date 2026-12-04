@@ -154,7 +154,7 @@ def should_normalize(lang, voice):
 
 CUSTOM_PREFIX = "custom:"
 
-# Per-custom-voice generation settings, validated on save.
+# Per-voice generation settings, validated on save.
 # speed is applied after generation as a pitch-preserving time stretch;
 # the rest map onto model.generate's decoding arguments.
 VOICE_SETTINGS = {
@@ -292,6 +292,8 @@ def generate_one(system, category, asset, lang):
     with _model_lock:
         for seg_lang, seg_text in segments:
             kwargs, normalize, vs = speaker_kwargs(fresh, voices_cfg[seg_lang], seg_lang)
+            if not str(voices_cfg[seg_lang]).startswith(CUSTOM_PREFIX):
+                vs = (system.get("voice_settings") or {}).get(seg_lang, {})
             gen_kw = {k: vs[k] for k in ("preset", "temperature", "top_k",
                                          "top_p", "min_p") if k in vs}
             if "seed" in vs:
@@ -354,6 +356,23 @@ def api_update_system(system: str, body: dict = Body(...)):
             sys_["short_name"] = clean_short(body["short_name"], "short system name")
         if "voices" in body:
             sys_["voices"] = {k: v for k, v in dict(body["voices"]).items() if v}
+        save_catalog(catalog)
+        return catalog_view(catalog)
+
+
+@app.put("/api/systems/{system}/voice-settings/{lang}")
+def api_update_system_voice_settings(system: str, lang: str, body: dict = Body(...)):
+    settings = clean_voice_settings(body.get("settings"))
+    with _catalog_lock:
+        catalog = load_catalog()
+        sys_ = find_system(catalog, system)
+        if lang not in catalog["languages"]:
+            raise HTTPException(422, f"Unknown language {lang!r}")
+        voice_settings = sys_.setdefault("voice_settings", {})
+        if settings:
+            voice_settings[lang] = settings
+        else:
+            voice_settings.pop(lang, None)
         save_catalog(catalog)
         return catalog_view(catalog)
 

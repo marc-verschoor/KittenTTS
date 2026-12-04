@@ -8,8 +8,8 @@
       "name": "Jamil Healthcare",
       "short_name": "jamil",
       "voices": {
-        "nl": "DutchGrandpaStory",
-        "en": "Bruno"
+        "en": "Bruno",
+        "nl": "custom:Roelof Hemmen"
       },
       "categories": [
         {
@@ -19,14 +19,14 @@
               "name": "welcome",
               "short_name": "welcome",
               "texts": {
-                "nl": "Welkom bij /dʒeɪ/amiel Healthcare Center. ",
+                "nl": "Welkom bij Jamiel Healthcare Center. ",
                 "en": "Welcome to Jamil Healthcare Center."
               },
               "generated": {
                 "nl": {
-                  "text": "Welkom bij /dʒeɪ/amiel Healthcare Center.",
-                  "at": 1796312671.151789,
-                  "voice": "DutchGrandpaStory"
+                  "text": "Welkom bij Jamiel Healthcare Center.",
+                  "at": 1796412283.789254,
+                  "voice": "custom:Roelof Hemmen"
                 },
                 "en": {
                   "text": "Welcome to Jamil Healthcare Center.",
@@ -50,7 +50,7 @@
               "generated": {
                 "nl": {
                   "text": "Welkom bij Jamil Healthcare Center. \n\nFor English, please press nine. \n\nVoor spoed, toets een 1, u wordt doorverbonden met de dokterstelefoon. \n\nDe praktijk is gesloten tot en met zondag zevenentwintig december. Voor waarnemingen en spoedgevallen die niet kunnen wachten tot na de vakantie; belt u op werkdagen van 8 uur tot 5 uur de dokterstelefoon op nul tien, twee acht zes, vijf nul, vijf nul. ik herhaal: nul tien, twee acht zes, vijf nul, vijf nul.\n\nNa 5 uur , In de avond, nacht of weekend, belt u alléén bij spoedgevallen met de Huisartsenpost  op nul tien, twee negen nul negen, acht acht acht. Ik herhaal: nul tien, twee negen nul negen, acht acht acht.\n\nVoor medicijnen die u chronisch gebruikt kunt u naar uw eigen apotheek. De verbinding wordt nu verbroken.",
-                  "at": 1796305055.6123788,
+                  "at": 1796412311.6542451,
                   "voice": "custom:Roelof Hemmen"
                 },
                 "en": {
@@ -330,7 +330,13 @@
             }
           ]
         }
-      ]
+      ],
+      "voice_settings": {
+        "nl": {
+          "preset": "expressive",
+          "temperature": 0.9
+        }
+      }
     },
     {
       "name": "Groene Hilledijk",

@@ -39,6 +39,18 @@ Then open <http://localhost:8300>.
 The first generation (and the voice dropdowns) load the KittenTTS 2 model,
 which takes a little while; after that, generation is quick.
 
+## Generation settings
+
+For a built-in voice, open its language's **Generation settings** under the
+system's voice selectors. Speed, preset, temperature, top-p, top-k, min-p and
+seed are independent per system and language, and apply to whichever built-in
+voice is selected there. Cloned voices continue to use their own settings on
+the **Custom voices** page.
+
+Settings affect newly generated audio. Regenerate existing assets to hear
+changes; settings changes alone do not mark assets as outdated, so uncheck
+**only missing / outdated** when regenerating a batch.
+
 ## GPU acceleration
 
 At model load the app checks what is available, in order:

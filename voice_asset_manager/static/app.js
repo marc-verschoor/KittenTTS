@@ -126,6 +126,8 @@ function renderSystem(system) {
 function renderVoiceSettings(system) {
   const wrap = $("#voice-selects");
   wrap.innerHTML = "";
+  const settingsWrap = $("#system-voice-settings");
+  settingsWrap.innerHTML = "";
   for (const lang of catalog.languages) {
     const label = document.createElement("label");
     const tag = document.createElement("span");
@@ -144,6 +146,16 @@ function renderVoiceSettings(system) {
     };
     label.append(tag, select);
     wrap.appendChild(label);
+    const selected = system.voices[lang];
+    if (selected && !selected.startsWith("custom:")) {
+      const settings = (system.voice_settings || {})[lang] || {};
+      const key = JSON.stringify(["system", system.name, lang]);
+      const path = `/api/systems/${encodeURIComponent(system.name)}/voice-settings/${encodeURIComponent(lang)}`;
+      const panel = renderGenerationSettings(settings, key, async (updated) => {
+        return api(path, { method: "PUT", body: JSON.stringify({ settings: updated }) });
+      }, `Generation settings (${lang})`);
+      settingsWrap.appendChild(panel);
+    }
   }
   ensureVoices();
 }
@@ -462,7 +474,11 @@ function renderVoicesPanel() {
       text.textContent = "“" + cv.reference_text + "”";
       card.appendChild(text);
     }
-    card.appendChild(renderCustomVoiceSettings(cv));
+    const path = `/api/custom-voices/${encodeURIComponent(cv.name)}`;
+    card.appendChild(renderGenerationSettings(cv.settings || {},
+      JSON.stringify(["custom", cv.name]),
+      async (updated) => api(path, { method: "PUT",
+        body: JSON.stringify({ settings: updated }) })));
     list.appendChild(card);
   }
 
@@ -494,18 +510,18 @@ const VOICE_SETTING_FIELDS = [
 
 const openSettings = new Set();   // keep settings panels open across re-renders
 
-function renderCustomVoiceSettings(cv) {
+function renderGenerationSettings(settings, key, saveSettings, title = "Generation settings") {
   const details = document.createElement("details");
   details.className = "voice-settings";
-  details.open = openSettings.has(cv.name);
+  details.open = openSettings.has(key);
   details.ontoggle = () => {
-    if (details.open) openSettings.add(cv.name);
-    else openSettings.delete(cv.name);
+    if (details.open) openSettings.add(key);
+    else openSettings.delete(key);
   };
-  const settings = cv.settings || {};
   const changed = Object.keys(settings).length;
-  details.innerHTML = `<summary>Generation settings${
-    changed ? ` <span class="muted">(${changed} customized)</span>` : ""}</summary>`;
+  const summary = document.createElement("summary");
+  summary.textContent = title + (changed ? ` (${changed} customized)` : "");
+  details.appendChild(summary);
   const grid = document.createElement("div");
   grid.className = "voice-settings-grid";
   const inputs = {};
@@ -539,8 +555,7 @@ function renderCustomVoiceSettings(cv) {
     const body = {};
     for (const [key, input] of Object.entries(inputs)) body[key] = input.value;
     try {
-      setCatalog(await api(`/api/custom-voices/${encodeURIComponent(cv.name)}`,
-        { method: "PUT", body: JSON.stringify({ settings: body }) }));
+      setCatalog(await saveSettings(body));
       toast("Settings saved — regenerate assets to hear the difference.");
     } catch (e) { toast(e.message, true); }
   };
@@ -549,8 +564,7 @@ function renderCustomVoiceSettings(cv) {
   reset.textContent = "Reset to defaults";
   reset.onclick = async () => {
     try {
-      setCatalog(await api(`/api/custom-voices/${encodeURIComponent(cv.name)}`,
-        { method: "PUT", body: JSON.stringify({ settings: {} }) }));
+      setCatalog(await saveSettings({}));
       toast("Settings reset to model defaults.");
     } catch (e) { toast(e.message, true); }
   };
